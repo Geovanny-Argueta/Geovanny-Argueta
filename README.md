@@ -1,16 +1,27 @@
-## Hi there 👋
+## 👋 About Me
+Cybersecurity professional focused on **Cloud Security**, **SIEM**, and **Detection Engineering**.
 
-<!--
-**Geovanny-Argueta/Geovanny-Argueta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔐 Areas of Focus
+- Cloud-based Security Operations
+- SIEM & Detection Engineering
+- Threat Hunting & Incident Response
+- Microsoft Security (Defender, Sentinel)
+- Wazuh SIEM
 
-Here are some ideas to get you started:
+## 🧪 Hands-on Work
+- Designing real-world detection engineering use cases
+- Creating and tuning rules, dashboards, and queries
+- Event correlation aligned with MITRE ATT&CK
+- Documenting and publishing security labs on GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Certifications
+- Microsoft SC-200 – Security Operations Analyst (in progress)
+- CompTIA Security+ (CE)
+- Cisco CyberOps Associate
+- Wazuh for Security Engineers
+- Fortinet Certified Associate in Cybersecurity
+- Cisco CCNA
+- AWS Cloud Practitioner
+
+📍 Bilbao, Spain  
+🔗 LinkedIn: https://linkedin.com/in/tu-perfil
