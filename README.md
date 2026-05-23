@@ -1,6 +1,4 @@
-# Geovanny Argueta
-
-## About Me
+# About Me
 
 I am a SOC Analyst Level 2 transitioning toward a Cybersecurity Engineer role, with hands-on experience in SIEM, EDR/XDR, identity protection, network security, endpoint security, and cloud security environments.
 
