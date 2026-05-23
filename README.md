@@ -1,37 +1,100 @@
-## 👋 About Me
+# Geovanny Argueta
 
-SOC Analyst Level 2 with a strong focus on SIEM Operations and Detection Engineering, experienced in analyzing security alerts, investigating incidents, and building practical detection use cases.
+## About Me
 
-I work daily with SIEM and XDR platforms such as Wazuh and Microsoft Defender, creating and tuning detection rules, dashboards, and queries to support real-world security operations. My work is driven by a strong engineering mindset, focusing not only on alert analysis but also on improving visibility, correlation, and response capabilities.
+I am a SOC Analyst Level 2 transitioning toward a Cybersecurity Engineer role, with hands-on experience in SIEM, EDR/XDR, identity protection, network security, endpoint security, and cloud security environments.
 
-Currently, I am strengthening my cloud security foundation through hands-on practice with Microsoft XDR and Azure, while preparing for Microsoft SC-200 and AZ-500 certifications as part of my transition toward a Cybersecurity Engineer role.
+I currently work with CrowdStrike Falcon for EDR, Incident Response, and Next-Generation SIEM operations, focusing on alert investigation, detection validation, security event correlation, and incident analysis.
 
-This GitHub documents my hands-on labs, detection engineering projects, and SIEM-focused documentation, reflecting how I approach security from an operational and engineering perspective.
+I also have practical experience with Wazuh, Microsoft XDR, Azure Identity Protection, Fortinet, FortiEMS, Cisco networking, ESET endpoint security, and basic AWS cloud security.
 
+My goal is to continue developing as a Cybersecurity Engineer by building strong technical skills in security architecture, detection engineering, cloud security, Linux security, incident response, and security control implementation.
 
-## 🔒 Areas of Focus
-- SIEM Operations & Detection Engineering
-- Security Monitoring & Incident Investigation
-- Threat Hunting & Alert Triage
-- Microsoft XDR (Defender, Sentinel)
-- Wazuh SIEM (Rules, Dashboards, Correlation)
-- Security Engineering Foundations (Cloud & On-Prem)
+---
 
+## Core Skills
 
-## 🧪 Hands-on Work
-- Designing real-world detection engineering use cases
-- Creating and tuning rules, dashboards, and queries
-- Event correlation aligned with MITRE ATT&CK
-- Documenting and publishing security labs on GitHub
+- SIEM Operations and Detection Engineering
+- EDR/XDR Investigation and Incident Response
+- CrowdStrike Falcon EDR and Next-Generation SIEM
+- Wazuh SIEM Deployment, Rules, Dashboards, and Use Cases
+- Microsoft XDR and Azure Identity Protection
+- Fortinet Firewall and FortiEMS
+- Cisco Networking and Network Security
+- ESET Endpoint Security
+- AWS Cloud Security Fundamentals
+- Security Monitoring and Alert Triage
+- SOC Investigation Workflows
+- Basic Python for Security Automation
 
-## 🎓 Certifications
-- Microsoft SC-200 – Security Operations Analyst (in progress)
-- CompTIA Security+ (CE)
+---
+
+## Certifications
+
+- Cisco CCNA
+- CompTIA Security+
+- CrowdStrike Falcon Incident Responder
+- CrowdStrike Falcon Next-Generation SIEM
 - Cisco CyberOps Associate
 - Wazuh for Security Engineers
-- Fortinet Certified Associate in Cybersecurity
-- Cisco CCNA
+- Fortinet Cybersecurity
 - AWS Cloud Practitioner
+- CyberArk
+- Python
 
-📍 Bilbao, Spain  
-🔗 LinkedIn: https://linkedin.com/in/tu-perfil
+---
+
+## Laboratories
+
+### Wazuh Lab Deployment
+
+A hands-on Wazuh SIEM lab built with Ubuntu Server, Windows Server, Kali Linux, and VMware Workstation, this lab is focused on building a practical SIEM environment to document security use cases, validate detections, analyze alerts, and simulate SOC investigation workflows.
+
+[View Wazuh Lab Deployment](https://github.com/Geovanny-Argueta/Wazuh-Lab-Deployment)
+
+---
+
+## Current Focus
+
+I am currently strengthening my skills in areas directly related to Cybersecurity Engineering:
+
+- Detection Engineering
+- SIEM Use Case Development
+- Cloud Security
+- Microsoft XDR and Azure Security
+- Linux Security
+- Endpoint Security
+- Incident Response
+- Security Automation with Python
+- Network Security with Fortinet and Cisco
+
+---
+
+## Future Projects
+
+### Linux for Cybersecurity
+
+A practical Linux learning path focused on system administration, hardening, log analysis, permissions, processes, services, networking, and security monitoring.
+
+### Kali Linux Security Labs
+
+Hands-on labs using Kali Linux for security testing, traffic generation, reconnaissance, vulnerability validation, and controlled attack simulations for SIEM detection.
+
+### Pentesting Fundamentals
+
+Basic penetration testing labs focused on reconnaissance, enumeration, vulnerability analysis, exploitation basics, reporting, and defensive validation.
+
+### Cloud Security
+
+Security labs focused on Microsoft Azure and AWS, including identity protection, IAM, logging, monitoring, security policies, and cloud threat detection.
+
+### ISO 27001
+
+Documentation and study notes focused on ISO 27001, information security management, risk assessment, security controls, compliance, and governance.
+
+---
+
+## Contact
+
+- Location: Bilbao, Spain
+- LinkedIn: https://linkedin.com/in/tu-perfil
