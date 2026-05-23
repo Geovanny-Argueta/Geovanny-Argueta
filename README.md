@@ -1,94 +1,97 @@
-# About Me
+<h1 align="center">Hi, I'm Geovanny Argueta</h1>
 
-I am a SOC Analyst Level 2 transitioning toward a Cybersecurity Engineer role, with hands-on experience in SIEM, EDR/XDR, identity protection, network security, endpoint security, and cloud security environments.
+<h3 align="center">SOC Analyst Level 2 | Future Cybersecurity Engineer</h3>
 
-I currently work with CrowdStrike Falcon for EDR, Incident Response, and Next-Generation SIEM operations, focusing on alert investigation, detection validation, security event correlation, and incident analysis.
-
-I also have practical experience with Wazuh, Microsoft XDR, Azure Identity Protection, Fortinet, FortiEMS, Cisco networking, ESET endpoint security, and basic AWS cloud security.
-
-My goal is to continue developing as a Cybersecurity Engineer by building strong technical skills in security architecture, detection engineering, cloud security, Linux security, incident response, and security control implementation.
+<p align="center">
+  SIEM • EDR/XDR • Detection Engineering • Incident Response • Cloud Security • Network Security
+</p>
 
 ---
 
-## Core Skills
+## About Me
 
-- SIEM Operations and Detection Engineering
-- EDR/XDR Investigation and Incident Response
-- CrowdStrike Falcon EDR and Next-Generation SIEM
-- Wazuh SIEM Deployment, Rules, Dashboards, and Use Cases
-- Microsoft XDR and Azure Identity Protection
-- Fortinet Firewall and FortiEMS
-- Cisco Networking and Network Security
-- ESET Endpoint Security
-- AWS Cloud Security Fundamentals
-- Security Monitoring and Alert Triage
-- SOC Investigation Workflows
-- Basic Python for Security Automation
+I am a **SOC Analyst Level 2** transitioning toward a **Cybersecurity Engineer** role.
+
+I have hands-on experience working with **CrowdStrike Falcon**, **Wazuh**, **Microsoft XDR**, **Azure Identity Protection**, **Fortinet**, **FortiEMS**, **Cisco networking**, **ESET**, and basic **AWS cloud security**.
+
+My main focus is to improve my skills in **security engineering**, **SIEM use case development**, **detection engineering**, **incident response**, **cloud security**, and **security automation**.
+
+---
+
+## Main Technical Focus
+
+| Area | Technologies |
+|---|---|
+| SIEM | Wazuh, CrowdStrike Falcon Next-Generation SIEM |
+| EDR/XDR | CrowdStrike Falcon, Microsoft XDR, ESET |
+| Network Security | Cisco, Fortinet, FortiEMS |
+| Identity Security | Microsoft Entra ID, Azure Identity Protection, CyberArk |
+| Cloud Security | Microsoft Azure, AWS fundamentals |
+| Automation | Python for cybersecurity tasks |
+| SOC Operations | Alert triage, incident investigation, detection validation |
 
 ---
 
 ## Certifications
 
-- Cisco CCNA
-- CompTIA Security+
-- CrowdStrike Falcon Incident Responder
-- CrowdStrike Falcon Next-Generation SIEM
-- Cisco CyberOps Associate
-- Wazuh for Security Engineers
-- Fortinet Cybersecurity
-- AWS Cloud Practitioner
-- CyberArk
-- Python
+| Certification | Focus Area |
+|---|---|
+| Cisco CCNA | Networking |
+| CompTIA Security+ | Cybersecurity Fundamentals |
+| CrowdStrike Falcon Incident Responder | Incident Response / EDR |
+| CrowdStrike Falcon Next-Generation SIEM | SIEM / Detection |
+| Cisco CyberOps Associate | SOC Operations |
+| Wazuh for Security Engineers | SIEM Engineering |
+| Fortinet Cybersecurity | Network Security |
+| AWS Cloud Practitioner | Cloud Fundamentals |
+| CyberArk | Identity / PAM |
+| Python | Automation |
 
 ---
-
-## Laboratories
 
 ### Wazuh Lab Deployment
 
-A hands-on Wazuh SIEM lab built with Ubuntu Server, Windows Server, Kali Linux, and VMware Workstation, this lab is focused on building a practical SIEM environment to document security use cases, validate detections, analyze alerts, and simulate SOC investigation workflows.
+A practical lab focused on deploying the base infrastructure for a **Wazuh SIEM environment**, this project documents the setup of Wazuh on Ubuntu Server, the onboarding of a Windows Server agent, and the integration of Kali Linux for future security testing and SIEM use cases.
 
-[View Wazuh Lab Deployment](https://github.com/Geovanny-Argueta/Wazuh-Lab-Deployment)
+<p align="center">
+  <a href="https://github.com/Geovanny-Argueta/Wazuh-Lab-Deployment">
+    <strong>View Wazuh Lab Deployment</strong>
+  </a>
+</p>
 
 ---
 
-## Current Focus
+## Current Learning Path
 
-I am currently strengthening my skills in areas directly related to Cybersecurity Engineering:
+I am currently focused on strengthening my skills in:
 
 - Detection Engineering
 - SIEM Use Case Development
-- Cloud Security
-- Microsoft XDR and Azure Security
+- CrowdStrike Falcon
+- Microsoft XDR
+- Azure Security
 - Linux Security
-- Endpoint Security
 - Incident Response
-- Security Automation with Python
-- Network Security with Fortinet and Cisco
+- Python for SOC Automation
+- Fortinet and Cisco Network Security
 
 ---
 
 ## Future Projects
 
-### Linux for Cybersecurity
+| Project | Goal |
+|---|---|
+| Linux for Cybersecurity | Build strong Linux administration and security skills |
+| Kali Linux Labs | Practice controlled security testing and traffic generation |
+| Pentesting Fundamentals | Learn reconnaissance, enumeration, exploitation basics, and reporting |
+| Cloud Security Labs | Practice Azure and AWS security monitoring and IAM concepts |
+| ISO 27001 | Study governance, risk management, controls, and compliance |
 
-A practical Linux learning path focused on system administration, hardening, log analysis, permissions, processes, services, networking, and security monitoring.
+---
 
-### Kali Linux Security Labs
+## Career Goal
 
-Hands-on labs using Kali Linux for security testing, traffic generation, reconnaissance, vulnerability validation, and controlled attack simulations for SIEM detection.
-
-### Pentesting Fundamentals
-
-Basic penetration testing labs focused on reconnaissance, enumeration, vulnerability analysis, exploitation basics, reporting, and defensive validation.
-
-### Cloud Security
-
-Security labs focused on Microsoft Azure and AWS, including identity protection, IAM, logging, monitoring, security policies, and cloud threat detection.
-
-### ISO 27001
-
-Documentation and study notes focused on ISO 27001, information security management, risk assessment, security controls, compliance, and governance.
+My goal is to grow into a **Cybersecurity Engineer** role by combining my SOC experience with strong technical skills in security architecture, SIEM engineering, endpoint protection, network security, identity protection, and cloud security.
 
 ---
 
