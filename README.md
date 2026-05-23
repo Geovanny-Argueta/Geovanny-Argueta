@@ -95,4 +95,5 @@ Documentation and study notes focused on ISO 27001, information security managem
 ## Contact
 
 - Location: Bilbao, Spain
-- LinkedIn: https://linkedin.com/in/tu-perfil
+- LinkedIn: www.linkedin.com/in/geovanny-argueta-lopez-8786bb190
+- Email: geovanyargueta@gmail.com
