@@ -49,15 +49,17 @@ My main focus is to improve my skills in **security engineering**, **SIEM use ca
 
 ---
 
-### Wazuh Lab Deployment
+## Featured Work
 
-A practical lab focused on deploying the base infrastructure for a **Wazuh SIEM environment**, this project documents the setup of Wazuh on Ubuntu Server, the onboarding of a Windows Server agent, and the integration of Kali Linux for future security testing and SIEM use cases.
+### [Wazuh Lab Deployment](https://github.com/Geovanny-Argueta/Wazuh-Lab-Deployment)
 
-<p align="center">
-  <a href="https://github.com/Geovanny-Argueta/Wazuh-Lab-Deployment">
-    <strong>View Wazuh Lab Deployment</strong>
-  </a>
-</p>
+I built an isolated VMware lab with Wazuh on Ubuntu Server, a monitored Windows Server 2022 endpoint, and Kali Linux for controlled testing. The repository documents the deployment, agent onboarding, and validation checks with step-by-step guides and screenshots.
+
+**Evidence:** [Lab overview](https://github.com/Geovanny-Argueta/Wazuh-Lab-Deployment/blob/main/Lab/01-Lab_Overview.md) · [Wazuh installation](https://github.com/Geovanny-Argueta/Wazuh-Lab-Deployment/blob/main/Lab/06-Wazuh-Installation.md) · [Windows agent validation](https://github.com/Geovanny-Argueta/Wazuh-Lab-Deployment/blob/main/Lab/08-Installing-the-Wazuh-Agent-on-Windows-Server.md)
+
+### SIEM Use Cases — in progress
+
+I am building an evidence-based collection of Wazuh detection and SOC investigation case studies. The first documentation covers log exploration; tested detections and investigation results will be added as they are validated. This repository is currently private and will be linked here when it is ready to share.
 
 ---
 
@@ -98,5 +100,5 @@ My goal is to grow into a **Cybersecurity Engineer** role by combining my SOC ex
 ## Contact
 
 - Location: Bilbao, Spain
-- LinkedIn: www.linkedin.com/in/geovanny-argueta-lopez-8786bb190
-- Email: geovanyargueta@gmail.com
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/geovanny-argueta-lopez-8786bb190)
+- Email: [geovanyargueta@gmail.com](mailto:geovanyargueta@gmail.com)
